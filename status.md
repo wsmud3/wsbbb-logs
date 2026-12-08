@@ -1,12 +1,12 @@
 # 服务器运行状态
 
-**心跳**: 2026-12-08 07:22:02 UTC / 北京时间 2026-12-08 15:22:02
+**心跳**: 2026-12-08 07:27:02 UTC / 北京时间 2026-12-08 15:27:02
 
 ## 游戏服
 
 | 服务器 | 状态 | 在线 | 连接 | 运行时长 |
 | --- | --- | --- | --- | --- |
-| 本地测试(100) | running | 0 | 0 | 0d 0h 0m |
+| 本地测试(100) | running | 0 | 0 | 0d 0h 1m |
 | 正式服(200) | running | 0 | 0 | 0d 0h 1m |
 
 ## Web 服务
@@ -17,13 +17,13 @@
 
 | 进程 | 状态 | restarts | 内存 | 运行时长 |
 | --- | --- | --- | --- | --- |
-| mud-game | online | 4430 | 93MB | 0d 0h 1m |
-| mud-web | online | 4321 | 88MB | 0d 0h 1m |
-| mud-game-test | online | 1153 | 129MB | 0d 0h 0m |
+| mud-game | online | 4431 | 93MB | 0d 0h 1m |
+| mud-web | online | 4322 | 87MB | 0d 0h 1m |
+| mud-game-test | online | 1154 | 128MB | 0d 0h 1m |
 
 ## 系统
 
-- 内存: 897MB / 3911MB
+- 内存: 873MB / 3911MB
 - 磁盘: 22% 已用（77G 可用）
 - 端口监听: 31300✔ 31301✔ 8088✔
 
@@ -34,8 +34,6 @@
 ## 最近部署（deploy.log 末尾 20 行）
 
 ```
-[2026-12-06 02:50:08] package-lock.json 未变化且依赖自检通过，跳过 npm ci
-[2026-12-06 02:50:30] Deployment failed at line 60; keep player database and inspect services
 [2026-12-06 02:55:06] package-lock.json 未变化且依赖自检通过，跳过 npm ci
 [2026-12-06 02:55:28] Deployment failed at line 60; keep player database and inspect services
 [2026-12-06 03:00:07] package-lock.json 未变化且依赖自检通过，跳过 npm ci
@@ -54,4 +52,6 @@
 [2026-12-07 08:35:13] Verified release 2c1b7bcafafddc4f29e94d6a1f4dfa21a5430db5 on web and both game services
 [2026-12-08 07:20:07] package-lock.json 未变化且依赖自检通过，跳过 npm ci
 [2026-12-08 07:20:29] Deployment failed at line 60; keep player database and inspect services
+[2026-12-08 07:25:07] package-lock.json 未变化且依赖自检通过，跳过 npm ci
+[2026-12-08 07:25:12] Verified release f1c2fa438dbd206e964293118fd625fe888d78cb on web and both game services
 ```
